@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppcnpy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 79eab7aa68ed216a3e6af842f45158f1ac324ccdca7cc8171516e42925bf69df
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
